@@ -1,59 +1,187 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Zero Two AI</title>
+
     <link rel="stylesheet" href="/static/style.css">
 </head>
 
+
 <body>
+
 
 <div class="app">
 
+
     <div class="header">
-        🌸 Zero Two AI
-        <span>ONLINE</span>
+
+
+        <div class="logo">
+            🌸 Zero Two AI
+        </div>
+
+
+        <div class="status">
+            <span class="dot"></span>
+            ONLINE
+        </div>
+
+
+        <div class="account">
+
+            {% if user %}
+            <span class="username">
+                👤 {{ user }}
+            </span>
+            {% endif %}
+
+
+            <a href="/logout">
+
+                <button class="login-btn">
+                    LOGOUT
+                </button>
+
+            </a>
+
+        </div>
+
+
     </div>
+
+
+
 
     <div class="main">
 
+
+
         <div class="avatar">
-            <div class="circle">
-                ZERO TWO
+
+
+
+            <div class="circle avatar-animation">
+
+
+                <img
+                    src="/static/avatar.png"
+                    alt="Zero Two"
+                    class="avatar-img"
+                >
+
+
             </div>
 
-            <p>Virtual Human Friend</p>
+
+
+            <h2>
+                Zero Two
+            </h2>
+
+
+
+            <p>
+                Virtual Human Friend
+            </p>
+
+
+            <div class="emotion">
+
+                💗 Emotion: Happy
+
+            </div>
+
+
+
         </div>
+
+
+
+
+
 
         <div class="chat">
 
+
+
             <div id="reply" class="messages">
-                Hello Hiro 💗<br>
-                Main Zero Two AI hoon.
+
+
+
+                <div class="bot-msg">
+
+                    💗 Hello Hiro
+
+                    <br><br>
+
+                    Main Zero Two AI hoon.
+
+                </div>
+
+
+
             </div>
+
+
+
+
+
 
             <div class="input-box">
 
+
+
                 <input
+
                     id="msg"
+
                     type="text"
+
                     placeholder="Talk with Zero Two..."
+
+                    autocomplete="off"
+
                 >
 
+
+
+
                 <button onclick="send()">
+
                     SEND
+
                 </button>
+
+
+
 
             </div>
 
+
+
+
         </div>
+
+
+
 
     </div>
 
+
+
+
 </div>
 
-<!-- JavaScript File -->
+
+
 <script src="/static/script.js"></script>
 
+
+
 </body>
+
 </html>

@@ -71,24 +71,20 @@ body::before{
 }
 
 .circle{
+
     width:320px;
     height:320px;
-    border-radius:50%;
-    background:linear-gradient(135deg,#ff2bd633,#ffffff10);
-    border:4px solid #ff2bd6;
+
     display:flex;
     justify-content:center;
     align-items:center;
-    color:#ff2bd6;
-    font-size:38px;
-    font-weight:bold;
-    animation:pulse 3s infinite;
-    box-shadow:
-    0 0 30px #ff2bd6,
-    0 0 80px #ff2bd655,
-    inset 0 0 40px #ff2bd655;
-}
 
+    background:transparent;
+    border:none;
+    box-shadow:none;
+
+}
+    
 .avatar p{
     margin-top:25px;
     color:#ffc6f3;
@@ -196,5 +192,222 @@ button:hover{
 .header{
     font-size:26px;
 }
+
+}
+/* ===== New UI ===== */
+
+.logo{
+    letter-spacing:2px;
+}
+
+.status{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:#00ff88;
+    font-size:15px;
+}
+
+.dot{
+    width:12px;
+    height:12px;
+    border-radius:50%;
+    background:#00ff88;
+    box-shadow:0 0 15px #00ff88;
+    animation:blink 1.5s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity:.3;
+    }
+}
+
+.avatar-img{
+
+    width:320px;
+    height:320px;
+
+    object-fit:contain;
+
+    border-radius:0;
+
+    animation:
+    float 4s ease-in-out infinite,
+    softGlow 3s infinite alternate;
+
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-8px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.avatar h2{
+    margin-top:20px;
+    color:#ff66e8;
+    font-size:34px;
+    text-shadow:0 0 15px #ff2bd6;
+}
+
+.bot-msg{
+    background:rgba(255,43,214,.15);
+    border:1px solid #ff2bd6;
+    padding:15px;
+    border-radius:15px;
+    box-shadow:0 0 20px rgba(255,43,214,.25);
+}
+
+/* ===== ZERO TWO ADVANCED ANIMATION ===== */
+
+
+.avatar-animation{
+    animation: zeroTwoBreath 3s ease-in-out infinite;
+}
+
+
+@keyframes zeroTwoBreath{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.04);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+
+/* Avatar Neon Energy Effect */
+
+.circle{
+
+    animation:
+    pulse 3s infinite,
+    glowMove 4s infinite alternate;
+
+}
+
+
+@keyframes glowMove{
+
+    from{
+        box-shadow:
+        0 0 30px #ff2bd6,
+        0 0 80px #ff2bd655;
+    }
+
+    to{
+        box-shadow:
+        0 0 50px #ff66e8,
+        0 0 120px #ff2bd699;
+    }
+
+}
+
+
+/* Emotion Display */
+
+.emotion{
+
+    margin-top:20px;
+
+    color:#ffb6ed;
+
+    font-size:18px;
+
+    text-shadow:
+    0 0 10px #ff2bd6;
+
+}
+
+
+/* User Name */
+
+.username{
+
+    color:#ff66e8;
+
+    font-size:16px;
+
+    margin-right:15px;
+
+}
+
+
+
+/* Smooth Avatar Floating */
+
+.avatar-img{
+
+    animation:
+    float 4s ease-in-out infinite,
+    softGlow 3s infinite alternate;
+
+}
+
+
+
+@keyframes softGlow{
+
+    from{
+
+        filter:
+        drop-shadow(0 0 10px #ff2bd6);
+
+    }
+
+    to{
+
+        filter:
+        drop-shadow(0 0 30px #ff66e8);
+
+    }
+
+}
+
+/* ===== ZERO TWO BLINK EFFECT ===== */
+
+.avatar-img{
+    animation:
+    float 4s ease-in-out infinite,
+    softGlow 3s infinite alternate,
+    blinkEffect 5s infinite;
+}
+
+
+@keyframes blinkEffect{
+
+    0%{
+        opacity:1;
+    }
+
+    45%{
+        opacity:1;
+    }
+
+    48%{
+        opacity:0.75;
+    }
+
+    50%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:1;
+    }
 
 }
